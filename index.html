@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chuddzie is a collection of fun browser games.">
+  <title>chuddzie | Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Chuddzie home"><span class="brand-mark">c</span> chuddzie</a>
+    <span class="top-note">A little break, a little fun.</span>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">◐</button>
+  </header>
+
+  <main class="page">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">YOUR GAME CORNER</p>
+        <h1>Hey there. <span>Ready to play?</span></h1>
+        <p class="subhead">Pick a game and have some fun.</p>
+      </div>
+      <div class="welcome-icon" aria-hidden="true">🎮</div>
+    </section>
+
+    <section class="tools" aria-label="Find games">
+      <label class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search games..." autocomplete="off">
+      </label>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All games</button>
+        <button class="filter" data-category="Puzzle">🧩 Puzzle</button>
+        <button class="filter" data-category="Arcade">🕹️ Arcade</button>
+        <button class="filter" data-category="Sports">⚽ Sports</button>
+        <button class="filter" data-category="Strategy">♟️ Strategy</button>
+      </div>
+    </section>
+
+    <section class="games-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Games for you</h2></div>
+        <span id="gameCount" class="count">6 games</span>
+      </div>
+      <div class="game-grid" id="gameGrid"></div>
+      <p class="empty hidden" id="emptyState">No games found. Try another search.</p>
+    </section>
+
+    <section class="player hidden" id="player" aria-live="polite">
+      <div class="player-head">
+        <div><p class="eyebrow">NOW PLAYING</p><h2 id="gameTitle">Game</h2></div>
+        <button class="close-btn" id="closeGame">✕ Close</button>
+      </div>
+      <div class="game-stage" id="gameStage"></div>
+    </section>
+
+    <footer><span>chuddzie</span><span>Play fair. Take breaks. Be kind.</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
